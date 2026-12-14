@@ -35,7 +35,7 @@ Laptop 9 was excluded due to the battery being broken. We discovered that laptop
 
 ## Frames vs. Time
 
-![Frames vs Time](framevstime.jpg)
+![Frames vs Time](Framevstime.jpg)
 
 
 
