@@ -1,5 +1,6 @@
 # Laptops-Extra-Labor-TME441
 The goal of this experiment is to test all the laptops battery capacity from the laptop cart used in TME441. We noticed that the laptops greatly differentiate in the time it takes for the battery to drain. So, to reduce the inconvenience of using these laptops for future students, we designed an experiment to help quantify this observation. In this experiment we will run a battery drain test on each laptop and time how long it takes before powering off.
+#### Authors: Tim and Jesus
 
 ## Methods
 In order to get the most accurate results we need to set some Identical test parameters:
