@@ -31,15 +31,16 @@ This will ensures each laptop undergoes the same exact test. The testing program
 | 7 | 3 | 28:30 | 8 |
 | 10 | 55 | 26:30 | 6 |
 
-Laptop 9 was excluded due to the battery being broken. We discovered that laptop 9 only charges to 26 percent then stops charging. Laptop 8 was excluded due it being checked out by a student. In addition to time, we kept track of the frames rendered on by the laptop as well as their idle cpu usage. After graphing we found that there was no distinct correlation between time and idle cpu usage nor frames and idle cpu usage. But what seems like an obvious result, more time resulted in more frames being completed.
+Laptop 9 was excluded due to the battery being broken. We discovered that laptop 9 only charges to 26 percent then stops charging. Laptop 8 was excluded due it being checked out by a student. In addition to time, we kept track of the frames rendered on by the laptop as well as their idle cpu usage. We noticed that the idle cpu usage varried quite a bit from each laptop even after closing as much unwanted programs as possible. Each laptop has some different software or apps installed causing this change. So, we thought we may see some correlation to battery life. After graphing we found that there was no distinct correlation between time and idle cpu usage nor frames and idle cpu usage. But what seems like an obvious result, more time resulted in more frames being completed.
 
 ### Frames vs. Time
 
 ![Frames vs Time](Framevstime.jpg)
 
-Laptops 2 and 7 were the best performing for time and frames and laptop 6 was noticabley the worst performing. The fact that laptop 6 had only 33 percent idle cpu usage and laptop 7 had 2 had 40 percent shows that the idle cpu usage doesn't really mean much. So, for future students we'd tell them to use 2, 7 and 3, avoid 6 and the rest fall in between the good and bad.
+Laptops 2 and 7 were the best performing for time and frames and laptop 6 was noticabley the worst performing. The fact that laptop 6 had only 33 percent idle cpu usage and laptop 7 had 2 had 40 percent shows that the idle cpu usage doesn't really mean much. So, for future students we'd tell them to use 2, 7 and 3, avoid 6 and the rest fall in between the good and bad. We also
 
 ## Conlcusion
+We'd recommend replacing laptop 9 as it just does not charge at all. We're also aware that the laptops may/will perform differently under an idle state and not a maximum load. Sadly we did not have the time to test this, but this test could provide better results and even imply how we can improve battery life without neccesarrily replacing the battery or laptop. In class we noticed that laptops 2 and 7 had far better battery life than the others and we proved this. Laptops 1, 4-6 and 10 will benefit from using low battery mode and low brighness as they are preforming well under what 3, 7 and 2 are doing.
 
 
 
