@@ -31,6 +31,9 @@ This will ensures each laptop undergoes the same exact test. The testing program
 | 7 | 3 | 28:30 | 8 |
 | 10 | 55 | 26:30 | 6 |
 
+Laptop 9 was excluded due to the battery being broken. We discovered that laptop 9 only charges to 26 percent then stops charging. Laptop 8 was excluded due it being checked out by a student. In addition to time, we kept track of the frames rendered on by the laptop as well as their idle cpu usage. After graphing we found that there was no distinct correlation between time and idle cpu usage nor frames and idle cpu usage. But what seems like an obvious result, more time resulted in more frames being completed
+
+
 
 
 
